@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = "*"
+requests = "*"
+scikit-learn = "*"
+matplotlib = "*"
+seaborn = "*"
+numpy = "==2.2"
+openpyxl = "*"
+statsmodels = "*"
+torch = "*"
+lightgbm = "*"
+xgboost = "*"
+shap = "*"
+bayesian-optimization = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
